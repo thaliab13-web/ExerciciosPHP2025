@@ -2,15 +2,15 @@
 
 Este projeto é um exercício prático da disciplina **Programação WEB 1**, onde é feito o processamento de dados de um formulário HTML utilizando **PHP**.
 
-## 📌 Descrição
+##  Descrição
 O sistema recebe o **nome do aluno**, suas **notas** e respectivos **pesos**, calcula a **média ponderada** e exibe o resultado formatado na tela.
 
-### 🖥️ Estrutura do projeto
+### Estrutura do projeto
 - `index.html` → Página inicial com o formulário para entrada de dados do aluno.  
 - `recebe-dados.php` → Script PHP que processa os dados enviados pelo formulário e retorna o resultado.  
 - `exerc1.css` → Arquivo de estilo utilizado para personalizar a página.  
 
-### 🚀 Como executar
+### Como executar
 1. Faça o download ou clone este repositório:
    ```bash
    git clone https://github.com/seu-usuario/nome-do-repositorio.git
@@ -23,12 +23,12 @@ O sistema recebe o **nome do aluno**, suas **notas** e respectivos **pesos**, ca
 
 5. Preencha os campos e clique em Processar nota do aluno.
 
- 📷 Demonstração
+ Demonstração
   - Formulário: Entrada de dados do aluno.
 
   - Resposta: Exibição do nome e da média final calculada.
 
- 🛠️ Tecnologias utilizadas
+ Tecnologias utilizadas
 
    - HTML5
 
